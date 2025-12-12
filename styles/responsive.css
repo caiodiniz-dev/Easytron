@@ -1,0 +1,31 @@
+/* ===== LAYOUT MOBILE EM COLUNA ===== */
+@media (max-width: 768px) {
+
+  /* Tudo em coluna */
+  .section,
+  .container,
+  .solutions-grid,
+  .ai-content,
+  .contact-wrapper,
+  .platform-gallery,
+  .process-grid,
+  .stats-grid,
+  .features-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100%;
+    gap: var(--spacing-lg);
+  }
+
+  /* Remove colunas do grid */
+  .solutions-grid,
+  .platform-gallery,
+  .stats-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Inputs do formulário em coluna */
+  .contact-form .form-group {
+    width: 100% !important;
+  }
+}

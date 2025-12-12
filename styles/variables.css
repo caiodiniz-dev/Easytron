@@ -1,0 +1,55 @@
+/* Design Tokens and Variables */
+:root {
+  /* Brand Colors (Based on Logo) */
+  --brand-primary: #00c4cc;
+  --brand-secondary: #94a3b8;
+
+  /* Interface Colors (Dark Mode) */
+  --bg-page: #0f172a;
+  --bg-card: #1e293b;
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+
+  /* Action Colors */
+  --btn-cta: #f59e0b;
+  --btn-cta-hover: #d97706;
+  --btn-text: #ffffff;
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(135deg, #0f172a 0%, #0c2b38 100%);
+  --gradient-glow: linear-gradient(90deg, #00c4cc 0%, #22d3ee 100%);
+  --gradient-card: linear-gradient(135deg, rgba(0, 196, 204, 0.1) 0%, rgba(34, 211, 238, 0.05) 100%);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 196, 204, 0.1);
+  --shadow-md: 0 4px 20px rgba(0, 196, 204, 0.2);
+  --shadow-lg: 0 10px 40px rgba(0, 196, 204, 0.3);
+  --shadow-xl: 0 20px 60px rgba(0, 196, 204, 0.4);
+
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  --spacing-2xl: 64px;
+  --spacing-3xl: 80px;
+  --spacing-4xl: 120px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 50%;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Z-index layers */
+  --z-header: 1000;
+  --z-modal: 2000;
+  --z-float: 999;
+}
